@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f9dce7">
+<title>para mamor ♡</title>
+<style>
+:root{--pink:#f4b8cd;--rose:#c96f91;--ink:#704b5b;--cream:#fffaf8;--pale:#fff0f5}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 10% 10%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff8fa,#fbe4ed 55%,#fff8f3);color:var(--ink);font-family:Georgia,'Times New Roman',serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:radial-gradient(#d88da8 .7px,transparent .7px);background-size:17px 17px}
+.wrap{width:min(920px,92%);margin:auto;padding:30px 0 60px;position:relative}
+.top{text-align:center;font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b87991}
+.hero{margin:22px auto 26px;text-align:center;padding:54px 22px 46px;border:1px solid #f0c8d7;border-radius:28px;background:rgba(255,255,255,.72);box-shadow:0 18px 55px #b76d8518;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#f2c2d3;font-size:90px;opacity:.55}.hero:before{left:18px;top:8px}.hero:after{right:20px;bottom:0}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c27d97}
+h1{font-size:clamp(42px,9vw,76px);font-weight:normal;margin:12px 0 8px;color:#b96585}
+.subtitle{font-size:17px;line-height:1.7;max-width:520px;margin:0 auto 24px}
+button{border:0;background:#c97896;color:white;padding:12px 20px;border-radius:999px;font:13px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 5px 15px #c9789633;transition:.2s}
+button:hover{transform:translateY(-2px);background:#b96585}
+button.secondary{background:#fff;color:#a75e7d;border:1px solid #edc2d2;box-shadow:none}
+.section{background:rgba(255,255,255,.76);border:1px solid #f0d1dc;border-radius:23px;padding:26px;margin:18px 0;box-shadow:0 10px 30px #b76d8510}
+h2{font-size:27px;font-weight:normal;color:#b96585;margin:0 0 8px}
+.small{font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#bd879b}
+.section p{font-size:16px;line-height:1.8;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:18px}
+.tile{background:#fff5f8;border:1px dashed #e7b8ca;border-radius:17px;padding:17px;min-height:125px}
+.tile .symbol{font-size:25px}.tile h3{font-size:18px;font-weight:normal;color:#a95d7c;margin:8px 0 4px}.tile p{font-size:14px;margin:0;line-height:1.55}
+.letter{display:none;background:#fff7fa;border-left:3px solid #d98eaa;padding:18px 20px;margin-top:18px;border-radius:0 14px 14px 0;line-height:1.9;font-size:16px;white-space:pre-line}
+.letter.show{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.center{text-align:center}
+.reason{font-size:19px;line-height:1.6;min-height:62px;color:#a65d7c;margin:16px auto;max-width:580px}
+.note{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+input{border:1px solid #e8bdce;border-radius:12px;padding:11px 12px;background:#fffafd;color:var(--ink);font:14px Arial,sans-serif;min-width:0}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.photo{aspect-ratio:4/5;border:1px dashed #dfa9bd;border-radius:14px;background:linear-gradient(145deg,#fff0f5,#f9dce7);display:flex;align-items:center;justify-content:center;text-align:center;padding:0;color:#a76b83;font:13px Arial,sans-serif;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.music-section{background:linear-gradient(135deg,#f4f7e9,#fff8fa 78%);border-color:#cbd8ae;box-shadow:0 10px 30px #7e96651a}.music-section h2{color:#71865a}.music-section .small{color:#82956b}.music-section button.secondary{color:#71865a;border-color:#c5d2a8;background:#fbfdf5}.music-section input{border-color:#cbd8ae;background:#fdfff8}.music-section p{color:#74865e}.matcha-bow{color:#8b9b6a;font-size:22px;margin-left:7px}.footer{text-align:center;padding:28px 8px 0;color:#b17b90;font-size:14px;line-height:1.8}
+.heart{display:inline-block;color:#d47e9e;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.25)}}
+.playlist-link{display:inline-block;margin-top:10px;color:#71865a;font-weight:bold;text-decoration:underline;font-size:15px}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}.section{padding:21px}.photo-grid{grid-template-columns:repeat(3,1fr)}.photo{font-size:11px}.hero{padding:48px 16px 38px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">un pequeño rincón para alguien especial ♡</div>
+  <div class="top" style="margin-top:9px;color:#91a174;letter-spacing:2px">୨୧ fresitas, moñitos, matcha y un poquito de rock ୨୧</div>
+  <header class="hero">
+    <div class="eyebrow">hecho con cariño, para vos</div>
+    <div style="font-size:20px;color:#8d9d70;margin-top:8px">♡ ✿ ♡</div>
+    <h1>mamor</h1>
+    <p class="subtitle">No sabía cómo guardar todo el cariño que te tengo en un solo lugar… así que hice este rinconcito para vos.</p>
+    <button onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">hay algo para vos ♡</button>
+  </header>
+
+  <section class="section" id="carta">
+    <div class="small">01 · una cartita</div>
+    <h2>Unas palabras para vos</h2>
+    <p>Porque a veces las palabras se quedan cortas, pero igual quiero intentar.</p>
+    <button id="openLetter">Abrir mi carta ✉</button>
+    <div class="letter" id="letter">No se como, pero me seguís enamorando como si todavía tuviéramos 10 y 11 añitos y experimentando por primera vez el amor. Estoy muy agradecida de tener a una persona como vos en mi vida, por todos los momentos que pasamos, por la manera en la q me haces reír aunque no lo puedas ver. En estos años aprendí mucho; como tratarte y no tratarte, como hacerte sentir amada, en tratar de no fallar, y sobre todo... Mantenerlo todo vivo con colores rosas y verdes coloridos, y no con colores apagados como un día lluvioso sin tener a alguien como abrigo. Aunque quizá tengamos nuestras diferencias, pero nos unimos como el Ying Yang, quizá sea el hilo rojo que nos hace unirnos como el primer día. Te amo demasiado, nunca lo dudes 💕
+
+Con dulce amor, Tu futura esposa 🤍</div>
+  </section>
+
+  <section class="section">
+    <div class="small">02 · pequeñas razones</div>
+    <h2>Una razón más para quererte</h2>
+    <p class="center">Tocá el botón y dejá que salga una al azar.</p>
+    <div class="reason center" id="reason">Tu forma de hacer especiales hasta los días más comunes. ♡</div>
+    <div class="center"><button id="reasonBtn">Otra razón ♡</button></div>
+  </section>
+
+  <section class="section">
+    <div class="small">03 · nuestro rinconcito</div>
+    <h2>Recuerdos para guardar</h2>
+    <div class="photo-grid">
+      <div class="photo"><img src="1000186484.jpg" alt="Recuerdo 1"></div>
+      <div class="photo"><img src="1000170356.jpg" alt="Recuerdo 2"></div>
+      <div class="photo"><img src="1000181690.jpg" alt="Recuerdo 3"></div>
+    </div>
+    <p class="center" style="margin-top:14px">mis momentos favoritos son cuando jugamos cualquier cosa pq siempre termino feliz :3</p>
+  </section>
+
+  <section class="section music-section">
+    <div class="small">04 · una canción para vos <span class="matcha-bow">✿</span></div>
+    <h2>Nuestra banda sonora</h2>
+    <p>una segunda playlist, pero esta vez de amor sisisiisi</p>
+    <p><a class="playlist-link" href="https://open.spotify.com/playlist/1fOLYZGoPxT3xU0rYEVXE1?si=WVmJC1DZR4G7JXR519XhPg&utm_source=copy-link&pt=7e147c9f59189c2988ab79e78e154d90&pi=pWAvGLWuT3Ob6&sci=spotify%3Acard-config%3A4KPxTUqzbQMjRFRyY67t4I" target="_blank" rel="noopener noreferrer">Abrir nuestra playlist de amor en Spotify ♡</a></p>
+  </section>
+
+  <section class="section center">
+    <div class="small">05 · una última cosita</div>
+    <h2>Un botón con sorpresa</h2>
+    <p>Porque siempre puede haber un poquito más de cariño.</p>
+    <button id="surpriseBtn">No tocar… o sí 👀</button>
+    <p id="surprise" class="reason" aria-live="polite"></p>
+  </section>
+
+  <footer class="footer">୨୧ un mundo de rosa, matcha y canciones ୨୧<br>hecho especialmente para mamor<br><span class="heart">♥</span> con cariño, de mí para vos <span class="heart">♥</span></footer>
+</main>
+<script>
+const reasons=[
+"Tu forma de hacer especiales hasta los días más comunes. ♡",
+"Cómo una conversación con vos puede cambiarme el día.",
+"Tu manera única de ser, incluso en los detalles más chiquitos.",
+"Las risas que compartimos y las que todavía nos esperan.",
+"Que seas vos, simplemente vos. ♡",
+"Cada recuerdo bonito que vamos construyendo.",
+"Porque siempre encuentro algo nuevo que me encanta de vos."
+];
+document.getElementById('openLetter').addEventListener('click',()=>{document.getElementById('letter').classList.toggle('show');document.getElementById('openLetter').textContent=document.getElementById('letter').classList.contains('show')?'Cerrar cartita ♡':'Abrir mi carta ✉'});
+document.getElementById('reasonBtn').addEventListener('click',()=>{const r=reasons[Math.floor(Math.random()*reasons.length)];document.getElementById('reason').textContent=r;});
+document.getElementById('surpriseBtn').addEventListener('click',()=>{document.getElementById('surprise').textContent='Si llegaste hasta acá, te debo un millón de besitos y un abrazo enorme. Te quiero, mamor. ♡'});
+</script>
+</body>
+</html>
